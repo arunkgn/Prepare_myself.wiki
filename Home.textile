@@ -1,0 +1,242 @@
+*  # Program to find duplicate elements in python List and
+*  # find the number of duplicates in list
+
+>>> a = [1,1,1,1,2,2,2,2,3,3,4,5,5]
+>>> d = {x:a.count(x) for x in a}
+>>> d
+{1: 4, 2: 4, 3: 2, 4: 1, 5: 2}
+>>> a, b = d.keys(), d.values()
+>>> a
+[1, 2, 3, 4, 5]
+>>> b
+[4, 4, 2, 1, 2]
+##########################################################
+Python for loop:
+for i in range(start, end, step):
+
+for i in range(1,10,1):
+    print(i)
+1
+2
+3
+4
+5
+6
+7
+8
+9
+for i in range(10,1,-1):
+    print(i)
+10
+9
+8
+7
+6
+5
+4
+3
+2
+##############################################
+Print string in reverse order:
+for i in range(start, end, step):
+str ="Hello"
+for i in range(len(str) - 1, -1, -1):
+    print(str[i])
+o
+l
+l
+e
+H
+##############################################
+import sys
+print("The Length of argv is " +str(len(sys.argv)))
+for i in range(0, len(sys.argv)):
+    print(sys.argv[i])	
+
+
+C:\Users\epqttwq\.PyCharmCE2019.1\config\scratches>python scratch.py test test2 test3 test4
+python scratch.py test test2 test3 test4
+The Length of argv is 5
+scratch.py
+test
+test2
+test3
+test4
+##############################################
+>>> 2 + 2
+4
+>>> 50 - 5*6
+20
+>>> (50 - 5*6) / 4
+5.0
+>>> 8 / 5  # division always returns a floating point number
+1.6
+###########################################
+Division (/) always returns a float. 
+To do floor division and get an integer result (discarding any fractional result) you can use the // operator; 
+to calculate the remainder you can use %:
+
+>>>
+>>> 17 / 3  # classic division returns a float
+5.666666666666667
+>>>
+>>> 17 // 3  # floor division discards the fractional part
+5
+>>> 17 % 3  # the % operator returns the remainder of the division
+2
+>>> 5 * 3 + 2  # result * divisor + remainder
+17
+>>> 5/0
+Traceback (most recent call last):
+  File "<input>", line 1, in <module>
+ZeroDivisionError: division by zero
+>>> 0/6
+0.0
+###########################################
+With Python, it is possible to use the ** operator to calculate powers 1:
+
+>>>
+>>> 5 ** 2  # 5 squared
+25
+>>> 2 ** 7  # 2 to the power of 7
+128
+###########################################
+If a variable is not “defined” (assigned a value), trying to use it will give you an error:
+
+>>>
+>>> n  # try to access an undefined variable
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'n' is not defined
+
+###########################################
+There is full support for floating point; operators with mixed type operands convert the integer operand to floating point:
+
+>>>
+>>> 4 * 3.75 - 1
+14.0
+############################################
+There are couple of methods for string reverse in python
+
+def reverse(s): 
+  str = "" 
+  for i in s: 
+    str = i + str
+  return str
+  
+s = "Geeksforgeeks"
+  
+print ("The original string  is : ",end="") 
+print (s) 
+  
+print ("The reversed string(using loops) is : ",end="") 
+print (reverse(s)) 
+
+2nd Method
+############
+
+# Python code to reverse a string 
+# using recursion 
+
+def reverse(s): 
+	if len(s) == 0: 
+		return s 
+	else: 
+		return reverse(s[1:]) + s[0] 
+
+s = "Geeksforgeeks"
+
+print ("The original string is : ",end="") 
+print (s) 
+
+print ("The reversed string(using recursion) is : ",end="") 
+print (reverse(s))
+
+3rd Method:
+############
+# Python code to reverse a string  
+# using stack 
+  
+# Function to create an empty stack. It  
+# initializes size of stack as 0 
+def createStack(): 
+    stack=[] 
+    return stack 
+   
+# Function to determine the size of the stack 
+def size(stack): 
+    return len(stack) 
+   
+# Stack is empty if the size is 0 
+def isEmpty(stack): 
+    if size(stack) == 0: 
+        return true 
+   
+# Function to add an item to stack . It 
+# increases size by 1     
+def push(stack,item): 
+    stack.append(item) 
+   
+# Function to remove an item from stack.  
+# It decreases size by 1 
+def pop(stack): 
+    if isEmpty(stack): return
+    return stack.pop() 
+   
+# A stack based function to reverse a string 
+def reverse(string): 
+    n = len(string) 
+       
+    # Create a empty stack 
+    stack = createStack() 
+   
+    # Push all characters of string to stack 
+    for i in range(0,n,1): 
+        push(stack,string[i]) 
+   
+    # Making the string empty since all 
+    # characters are saved in stack     
+    string="" 
+   
+    # Pop all characters of string and put 
+    # them back to string 
+    for i in range(0,n,1): 
+        string+=pop(stack) 
+           
+    return string 
+  
+# Driver code 
+s = "Geeksforgeeks"
+print ("The original string  is : ",end="") 
+print (s) 
+print ("The reversed string(using stack) is : ",end="") 
+print (reverse(s)) 
+####################################################
+string length function:
+# Python code to demonstrate string length  
+# using for loop 
+  
+# Returns length of string 
+def findLen(str): 
+    counter = 0    
+    for i in str: 
+        counter += 1
+    return counter 
+  
+  
+str = "geeks"
+print(findLen(str)) 
+
+Method 2:
+#########
+# Returns length of string 
+def findLen(str): 
+    counter = 0
+    while str[counter:]: 
+        counter += 1
+    return counter 
+  
+str = "geeks"
+print(findLen(str)) 
+################################################################
+
